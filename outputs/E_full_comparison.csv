@@ -1,0 +1,4 @@
+Model,RMSE (USD),MAE  (USD),Training Time (s)
+Simple RNN,173.3313,152.9262,5.46
+LSTM,64.1187,52.1671,8.19
+LSTM + Attention,134.2706,115.6061,8.41

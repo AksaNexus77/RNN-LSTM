@@ -1,0 +1,3 @@
+Model,RMSE (USD),MAE (USD),Training Time
+Simple RNN,173.3313,152.9262,5.46s
+LSTM,64.1187,52.1671,8.19s
